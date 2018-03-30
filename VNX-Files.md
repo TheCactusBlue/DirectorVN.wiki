@@ -1,0 +1,22 @@
+VNX (Visual Novel XML) Files are XML files that are used internally to power Director VN Engine. It uses .vnx extension.
+
+```xml
+<Script>
+    <Label name="main">
+        <Load>Audio/Music/Yawn</Load>
+        <Load type="sprite">Img/Char/moon</Load>
+
+        <Element-Create name="bg" path="Img/Bg/classroom1" x="960" y="540" _h="h"/>
+        <JS>log("hello world")</JS>
+        <Element-Create name="char" path="Img/Char/moon" x="960" y="1200" r="0" o="2" _h="h"/>
+        <Music-Play>Audio/Music/Yawn</Music-Play>
+        <Text>hello world</Text>
+        <Jump label="test"/>
+    </Label>
+    <Label name="test">
+        <Element-Destroy name="char"/>
+        <Text>Jump test here</Text>
+    </Label>
+</Script>
+```
+This is an example of .vnx script file.
